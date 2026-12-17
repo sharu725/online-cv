@@ -38,9 +38,11 @@ sidebar:
 career-profile:
     title: Career Profile
     summary: |
-      I am professional software test engineer in both web and mobile testing environments, focusing
-      on UI test automation past couple of years. I'm open-minded person always willing to help who
-      has a good technical skills, and is detailed oriented.
+      Senior QA Automation Engineer and Test Lead with 10 years of experience in web, mobile, and
+      enterprise software testing. Currently leading a 5-person automation team, driving AI
+      integration into test workflows, and collaborating closely with DevOps on Jenkins CI/CD
+      pipelines. Detail-oriented, pragmatic problem-solver who enjoys mentoring colleagues and
+      turning complex QA challenges into reliable, scalable solutions.
 education:
     - degree: Graduation
       university: Secondary School of Electrical Engineering. Major Informatics
@@ -58,7 +60,7 @@ interests:
     - item: Floorball
     - item: Test Automation    
 experiences:
-    - role: Software Test Engineer
+    - role: Software Test Engineer / Test Lead
       time: Sep 2020 - Present
       company: Whitestein Technologies s.r.o.
       details: |
@@ -67,11 +69,11 @@ experiences:
         - test a new features/tasks/improvements for application release, clarify the missing/unclear parts of
           specification with other teams, bug reporting and verification on different branches
         - write / maintenance / improvements / refactor of functional automated tests
-        - mentoring newcomers – automated testers
+        - Test Automation Lead (2026 - Present): Leading a team of 5 automation engineers, mentoring newcomers, and overseeing overall test automation strategy and quality standards
+        - AI Integration: Driving and managing the integration of AI into our test automation workflows to accelerate test creation and optimize failure analysis
         - I am responsible person for planning, preparing and running weekend run tests cca: 4000+
           automated tests, test environments, creation of wr test result pages for analysis etc
-        - Executed and control the jenkins jobs&build processes – migrations, jobs configuration, sanitization tests etc.
-    - role: Freelance Software Test Engineer
+        - DevOps & CI/CD Collaboration: Working closely with the DevOps team on configuring and maintaining Jenkins pipelines for automated testing, migrations, job configurations, and sanitization tests 
       time: July 2020 - Present
       company: Self employed / Contractor
     - role: Software Test Engineer - Mentor
@@ -172,6 +174,30 @@ skills:
     title: Skills &amp; Proficiency
 
     toolset:
+      - name: Test Automation & Strategy
+        level: 90%
+
+      - name: Selenium + JAVA / Gauge
+        level: 85%
+
+      - name: Test Leadership & Mentoring
+        level: 80%
+
+      - name: AI Integration in QA
+        level: 80%
+
+      - name: Jenkins / CI-CD Pipelines
+        level: 80%
+
+      - name: Groovy Scripting
+        level: 80%
+
+      - name: Maven & Flyway Migrations
+        level: 75%
+
+      - name: Oracle DB / SQL Developer
+        level: 80%
+
       - name: Exploratory Testing
         level: 90%
 
@@ -181,48 +207,39 @@ skills:
       - name: Mobile/Web Testing
         level: 80%
 
-      - name: RestFul API Testing
-        level: 60%
+      - name: RESTful API Testing
+        level: 80%
 
       - name: Test Plan, Cases & Processes
         level: 90%
 
-      - name: Test Automation
-        level: 60%
-        
-      - name: JSON/XML/SWAGGER
+      - name: JSON/XML/Swagger
         level: 90%
 
-      - name: HTML5/XPATH
+      - name: HTML5/XPath
         level: 90%
 
-      - name: Selenium+JAVA/Gauge
-        level: 60%
+      - name: SoapUI/Postman
+        level: 80%
+
+      - name: Gerrit Code Review
+        level: 90%
+
+      - name: SVN/GIT/GitHub
+        level: 75%
+
+      - name: VirtualBox / VMs & Kubernetes
+        level: 65%
 
       - name: TestComplete/Ranorex
         level: 60%
 
-      - name: VirtualBox
-        level: 60%
-
-      - name: SVN/GIT/GitHub
-        level: 60%
-        
-      - name: Gerrit review
-        level: 90%
-
-      - name: SQL developer
-        level: 60%
-      
-      - name: SoapUI/Postman
-        level: 70%
-      
-      - name: Apache Jmeter
+      - name: Apache JMeter
         level: 50%
-        
+
       - name: HP-QualityCenter ALM
         level: 90%
-        
+
       - name: JIRA/Confluence
         level: 90%
 
