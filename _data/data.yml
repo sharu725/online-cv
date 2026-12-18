@@ -68,12 +68,13 @@ experiences:
           area of wealth and asset management
         - test a new features/tasks/improvements for application release, clarify the missing/unclear parts of
           specification with other teams, bug reporting and verification on different branches
-        - write / maintenance / improvements / refactor of functional automated tests
+        - write / maintenance / improvements / refactor of functional automated java/gauge tests
+        - Python Scripting & Reporting: Maintaining and fixing Python scripts used to collect test results from the test server and automatically generate/publish reports to SharePoint
         - Test Automation Lead (2026 - Present): Leading a team of 5 automation engineers, mentoring newcomers, and overseeing overall test automation strategy and quality standards
         - AI Integration: Driving and managing the integration of AI into our test automation workflows to accelerate test creation and optimize failure analysis
         - I am responsible person for planning, preparing and running weekend run tests cca: 4000+
           automated tests, test environments, creation of wr test result pages for analysis etc
-        - DevOps & CI/CD Collaboration: Working closely with the DevOps team on configuring and maintaining Jenkins pipelines for automated testing, migrations, job configurations, and sanitization tests 
+        - DevOps & CI/CD Collaboration: Working closely with the DevOps team on configuring and maintaining Jenkins pipelines for automated testing, migrations, job configurations, and sanitization tests runned daily
     - role: Freelance Software Test Engineer
       time: July 2020 - Present
       company: Self employed / Contractor
@@ -182,7 +183,7 @@ skills:
         level: 85%
 
       - name: Test Leadership & Mentoring
-        level: 80%
+        level: 90%
 
       - name: AI Integration in QA
         level: 80%
@@ -191,13 +192,16 @@ skills:
         level: 80%
 
       - name: Groovy Scripting
-        level: 80%
+        level: 65%
+
+      - name: Python
+        level: 65%
 
       - name: Maven & Flyway Migrations
-        level: 75%
+        level: 65%
 
       - name: Oracle DB / SQL Developer
-        level: 80%
+        level: 70%
 
       - name: Exploratory Testing
         level: 90%
@@ -206,10 +210,10 @@ skills:
         level: 90%
 
       - name: Mobile/Web Testing
-        level: 80%
+        level: 70%
 
       - name: RESTful API Testing
-        level: 80%
+        level: 65%
 
       - name: Test Plan, Cases & Processes
         level: 90%
@@ -221,7 +225,7 @@ skills:
         level: 90%
 
       - name: SoapUI/Postman
-        level: 80%
+        level: 70%
 
       - name: Gerrit Code Review
         level: 90%
@@ -233,7 +237,7 @@ skills:
         level: 65%
 
       - name: TestComplete/Ranorex
-        level: 60%
+        level: 50%
 
       - name: Apache JMeter
         level: 50%
