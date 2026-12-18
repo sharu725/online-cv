@@ -62,7 +62,7 @@ interests:
 experiences:
     - role: Software Test Engineer / Test Lead
       time: Sep 2020 - Present
-      company: Whitestein Technologies s.r.o.
+      company: Expersoft Systems AG
       details: |
         - I am part of the team working on product Portfolio Management One – PM1 app focusing in the
           area of wealth and asset management
@@ -74,6 +74,7 @@ experiences:
         - I am responsible person for planning, preparing and running weekend run tests cca: 4000+
           automated tests, test environments, creation of wr test result pages for analysis etc
         - DevOps & CI/CD Collaboration: Working closely with the DevOps team on configuring and maintaining Jenkins pipelines for automated testing, migrations, job configurations, and sanitization tests 
+    - role: Freelance Software Test Engineer
       time: July 2020 - Present
       company: Self employed / Contractor
     - role: Software Test Engineer - Mentor
